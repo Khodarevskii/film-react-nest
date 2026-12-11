@@ -1,8 +1,12 @@
 # FILM!
 
-Fullstack-сервис о кино: React-фронтенд и NestJS-бэкенд с MongoDB. Учебный fullstack-проект с REST API, коллекцией Postman и Docker-вариантом развёртывания.
+FILM! — учебный сервис бронирования билетов в кино. Зритель выбирает фильм, сеанс и места в зале. При оформлении заказа API проверяет, свободны ли выбранные места.
 
-## Структура
+Готовая версия на React, NestJS и PostgreSQL 16 находится в ветке `deploy`. Доступ к расписанию и занятым местам реализован через TypeORM. Для локального запуска есть Docker Compose и SQL-скрипты с фильмами и сеансами.
+
+[Готовая версия](https://github.com/Khodarevskii/film-react-nest/tree/deploy) · [Запуск через Docker Compose](https://github.com/Khodarevskii/film-react-nest/blob/deploy/README.md#запуск-через-docker-compose) · [Проверка мест в коде API](https://github.com/Khodarevskii/film-react-nest/blob/deploy/backend/src/repository/films.repository.ts)
+
+## Структура ветки `main`
 
 ```
 backend/    # NestJS + Mongoose (MongoDB)
@@ -14,9 +18,8 @@ frontend/   # React + Vite + TypeScript
 - **Бэкенд:** NestJS, Mongoose, dotenv, REST API
 - **Фронтенд:** React, TypeScript, Vite, Storybook
 - **БД:** MongoDB
-- Docker-развёртывание — в ветке `feat/docker`
 
-## Запуск
+## Запуск версии на MongoDB
 
 ### 1. MongoDB
 
